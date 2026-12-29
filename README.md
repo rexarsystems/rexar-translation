@@ -2,6 +2,26 @@
 منصة الترجمة الذكية وفائقة السرعة، قابلة للتثبيت الفوري على خادمك أو جهازك الشخصي، مع مرونة التبديل بين المحركات السحابية والتشغيل المحلي (Offline) ولوحة إدارة متكاملة.
 ---
 
+> [!IMPORTANT]
+> **تحديث أمني مهم: الإصدار 2.3.0 (29 ديسمبر 2026).** إذا كانت المنصة مثبّتة لديك فحدّثها الآن. [التفاصيل وخطوات ما بعد التحديث](https://github.com/rexarsystems/rexar-translation/releases/tag/v2.3.0)
+>
+> **Important security update: version 2.3.0.** If you already run the platform, please update now. [Details](https://github.com/rexarsystems/rexar-translation/releases/tag/v2.3.0)
+
+## 🔄 التحديث | Update
+
+**سيرفر Linux:**
+```bash
+cd /opt/tr && sudo docker compose pull && sudo docker compose up -d --force-recreate
+```
+
+**الكمبيوتر الشخصي (من مجلد المشروع):**
+```
+docker compose pull
+docker compose up -d --force-recreate
+```
+
+---
+
 ## 🚀 التثبيت السحابي التلقائي (Ubuntu / Debian VPS)
 للتثبيت والتشغيل الفوري بأمر واحد:
 ```bash
