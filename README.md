@@ -3,9 +3,9 @@
 ---
 
 > [!IMPORTANT]
-> **تحديث أمني مهم: الإصدار 2.3.0 (29 ديسمبر 2026).** إذا كانت المنصة مثبّتة لديك فحدّثها الآن. [التفاصيل وخطوات ما بعد التحديث](https://github.com/rexarsystems/rexar-translation/releases/tag/v2.3.0)
+> **تحديث أمني مهم: الإصدار 2.3.1 (29 ديسمبر 2026).** إذا كانت المنصة مثبّتة لديك فحدّثها الآن. [الجديد في 2.3.1](https://github.com/rexarsystems/rexar-translation/releases/tag/v2.3.1) · [التحديث الأمني وخطوات ما بعده](https://github.com/rexarsystems/rexar-translation/releases/tag/v2.3.0)
 >
-> **Important security update: version 2.3.0.** If you already run the platform, please update now. [Details](https://github.com/rexarsystems/rexar-translation/releases/tag/v2.3.0)
+> **Important security update: version 2.3.1.** If you already run the platform, please update now. [What is new in 2.3.1](https://github.com/rexarsystems/rexar-translation/releases/tag/v2.3.1) · [Security update and next steps](https://github.com/rexarsystems/rexar-translation/releases/tag/v2.3.0)
 
 ## 🔄 التحديث | Update
 
